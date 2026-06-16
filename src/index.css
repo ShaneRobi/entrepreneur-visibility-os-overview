@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: "Manrope", sans-serif;
+  color: #dbe7ff;
+  background: #090f1f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(1200px 700px at 5% -5%, rgba(14, 165, 233, 0.22), transparent),
+    radial-gradient(900px 600px at 95% -10%, rgba(249, 115, 22, 0.15), transparent),
+    linear-gradient(180deg, #0a1020 0%, #060b16 100%);
+}
+
+.panel {
+  @apply rounded-2xl border border-white/10 bg-white/5 shadow-panel backdrop-blur;
+}
+
+.kicker {
+  @apply text-xs uppercase tracking-[0.14em] text-sky-300/90;
+}
